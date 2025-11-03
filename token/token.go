@@ -30,6 +30,8 @@ const (
     RPAREN = ")"
 	LBRACE = "{"
 	RBRACE = "}"
+	LBRACKET = "["
+	RBRACKET = "]"
 
 	FUNCTION = "FUNCTION"
 	LET = "LET"
@@ -40,6 +42,9 @@ const (
 	RETURN = "RETURN"
 	EQ = "=="
 	NOT_EQ = "!="
+
+	STRING = "STRING"
+	COLON = ":"
 
 
 )
